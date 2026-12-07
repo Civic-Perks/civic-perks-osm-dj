@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "DJ",
+  "name": "Djibouti"
+ },
+ "at": "2026-12-07T19:40:37Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 6632,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 6632,
+   "bytes": 525177,
+   "south": 10.9347,
+   "north": 12.7199
+  }
+ ],
+ "bytes": 525177,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 275,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 275,
+    "bytes": 25410,
+    "south": 10.95,
+    "north": 12.7136
+   }
+  ],
+  "bytes": 25410,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-dj",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 3746
+}
